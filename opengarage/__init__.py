@@ -5,7 +5,6 @@ import inspect
 import logging
 
 import aiohttp
-import asyncio
 
 from opengarage.dispatcher import CommandDispatcher
 from opengarage.errors import (ResponseError, TransportError,
